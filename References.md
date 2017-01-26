@@ -7,3 +7,5 @@
 [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
 
 [Virtual Ground or Rail Splitter circuits (9Vin to ±9Vout)](https://tangentsoft.net/elec/vgrounds.html)
+
+[Arduino protection](https://www.rugged-circuits.com/10-ways-to-destroy-an-arduino/)
