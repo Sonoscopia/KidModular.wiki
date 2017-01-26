@@ -5,3 +5,5 @@
 [Arduino Advanced Sound Synthesis](http://makezine.com/projects/make-35/advanced-arduino-sound-synthesis/)
 
 [Arduino Audio Output](http://www.instructables.com/id/Arduino-Audio-Output/)
+
+[Virtual Ground or Rail Splitter circuits (9Vin to ±9Vout)](https://tangentsoft.net/elec/vgrounds.html)
