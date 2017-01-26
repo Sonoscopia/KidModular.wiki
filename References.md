@@ -1,3 +1,5 @@
 [Arduino Audio Input](http://www.instructables.com/id/Arduino-Audio-Input/)
 
 [Direct Digital Synthesis](http://interface.khm.de/index.php/lab/interfaces-advanced/arduino-dds-sinewave-generator/)
+
+[Arduino Advanced Sound Synthesis](http://makezine.com/projects/make-35/advanced-arduino-sound-synthesis/)
