@@ -11,3 +11,5 @@
 [Arduino protection](https://www.rugged-circuits.com/10-ways-to-destroy-an-arduino/)
 
 [Passive mixer](http://www.instructables.com/id/Passive-Audio-Mixer-w-Channel-Volume-Control/)
+
+[Arduino Synth Playground](http://playground.arduino.cc/Main/ArduinoSynth)
