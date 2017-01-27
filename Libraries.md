@@ -1,0 +1,1 @@
+[Rotary Encoder Library](https://github.com/PaulStoffregen/Encoder)
