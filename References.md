@@ -13,3 +13,5 @@
 [Passive mixer](http://www.instructables.com/id/Passive-Audio-Mixer-w-Channel-Volume-Control/)
 
 [Arduino Synth Playground](http://playground.arduino.cc/Main/ArduinoSynth)
+
+[List of ADSRs](http://electro-music.com/forum/topic-31473.html)
