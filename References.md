@@ -14,6 +14,10 @@
 
 [Arduino Synth Playground](http://playground.arduino.cc/Main/ArduinoSynth)
 
+[Rotary Encoders](http://www.instructables.com/id/Improved-Arduino-Rotary-Encoder-Reading/?ALLSTEPS)
+
+[Arduino PlayGround - Rotary Encoders](http://playground.arduino.cc/Main/RotaryEncoders)
+
 [List of ADSRs](http://electro-music.com/forum/topic-31473.html)
 
 [A Thomas Henry VCA](http://www.birthofasynth.com/Thomas_Henry/Pages/VCA-1.html)
