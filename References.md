@@ -9,3 +9,5 @@
 [Virtual Ground or Rail Splitter circuits (9Vin to ±9Vout)](https://tangentsoft.net/elec/vgrounds.html)
 
 [Arduino protection](https://www.rugged-circuits.com/10-ways-to-destroy-an-arduino/)
+
+[Passive mixer](http://www.instructables.com/id/Passive-Audio-Mixer-w-Channel-Volume-Control/)
