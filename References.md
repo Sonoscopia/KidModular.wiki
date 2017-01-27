@@ -17,3 +17,5 @@
 [List of ADSRs](http://electro-music.com/forum/topic-31473.html)
 
 [A Thomas Henry VCA](http://www.birthofasynth.com/Thomas_Henry/Pages/VCA-1.html)
+
+[Popular IC's often used with Arduino](https://arduino-info.wikispaces.com/Popular-ICs)
